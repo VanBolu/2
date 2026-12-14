@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 group-title="Astra 19.2°E",3sat HD
 https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
-#EXTINF:-1 group-title="Astra 19.2°E",A la Une HD
-http://41.205.93.154/LA-UNE/index.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",a.tv
 http://190.93.224.42/ATV/index.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",Al Jazeera English HD
@@ -41,7 +39,7 @@ https://stream.ottlive.co.in/kbcnews/index.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",CNN International Europe
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",Cubavision Internacional
-https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
+https://media.streambrothers.com:19360/8308/8308.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",Das Erste HD
 https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",Deluxe Music
@@ -57,17 +55,13 @@ http://102.129.186.182:81/dmax/index.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",Dokusat
 https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",Euronews German
-http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts
+https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",France 24 (en Français)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Astra 19.2°E",Handystar TV 2
-https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/index.m3u8
-#EXTINF:-1 group-title="Astra 19.2°E",Handystar TV HD
-https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/index.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",HGTV HD
 https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",hr-fernsehen HD
-https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+https://dash2.antik.sk/live/test_rbb_tizen/playlist.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",HSE Trend HD
 https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",HSE24 Extra HD
@@ -83,7 +77,7 @@ https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",LCP HD
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",MTV
-http://23.237.104.106:8080/USA_MTV/index.m3u8
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",münchen.tv HD
 https://muenchentv.iptv-playoutcenter.de/muenchentv/muenchentv.stream_1/playlist.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",n-tv
@@ -93,7 +87,7 @@ http://tv1.intv.mk:1935/live/intv/index.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",Niederbayern TV HD
 https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/index.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",One HD
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
+https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",PORTADA
 https://amc-portlandia-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",ProSieben
@@ -110,8 +104,6 @@ https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
 https://stream01.stream.welocal.world/stream/fhd-rfo_66876/ngrp:stream_all/playlist.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",RIC
 https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
-#EXTINF:-1 group-title="Astra 19.2°E",RMC Life
-https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",RTL Television
 https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8
 #EXTINF:-1 group-title="Astra 19.2°E",S Neu Jerusalem
